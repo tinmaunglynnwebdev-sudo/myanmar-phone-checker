@@ -14,7 +14,7 @@ class PhoneCheckerServiceProvider extends ServiceProvider
         if ($this->app->runningInConsole()) {
             $this->publishes([
                 __DIR__.'/../config/phone-checker.php' => config_path('phone-checker.php'),
-            ], 'config');
+            ], 'phone-checker-config');
         }
     }
 
