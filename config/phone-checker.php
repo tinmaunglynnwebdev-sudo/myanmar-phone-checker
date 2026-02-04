@@ -21,34 +21,96 @@ return [
     */
     'countries' => [
 
+        'CN' => [
+            'name'            => 'China',
+            'flag'            => '🇨🇳',
+            'country_code'    => '86',
+            'national_prefix' => '0',
+            'min_length'      => 11,
+            'max_length'      => 11,
+            'regex'           => '/^(0|\+86)?1\d{10}$/',
+        ],
+
+        'US' => [
+            'name'            => 'USA',
+            'flag'            => '🇺🇸',
+            'country_code'    => '1',
+            'national_prefix' => null,
+            'min_length'      => 10,
+            'max_length'      => 11,
+            'regex'           => '/^(\+1)?\d{10}$/',
+        ],
+
+        'JP' => [
+            'name'            => 'Japan',
+            'flag'            => '🇯🇵',
+            'country_code'    => '81',
+            'national_prefix' => '0',
+            'min_length'      => 10,
+            'max_length'      => 10,
+            'regex'           => '/^(0|\+81)?[789]0\d{8}$/', // Mobile focus
+        ],
+
+        'VN' => [
+            'name'            => 'Vietnam',
+            'flag'            => '🇻🇳',
+            'country_code'    => '84',
+            'national_prefix' => '0',
+            'min_length'      => 9,
+            'max_length'      => 9,
+            'regex'           => '/^(0|\+84)?[35789]\d{8}$/',
+        ],
+
+        'GB' => [
+            'name'            => 'United Kingdom',
+            'flag'            => '🇬🇧',
+            'country_code'    => '44',
+            'national_prefix' => '0',
+            'min_length'      => 10,
+            'max_length'      => 10,
+            'regex'           => '/^(0|\+44)?7\d{9}$/',
+        ],
+
         'MM' => [
+            'name'            => 'Myanmar',
+            'flag'            => '🇲🇲',
             'country_code'    => '95',
             'national_prefix' => '09',
+            'min_length'      => 9,
+            'max_length'      => 12,
             'regex'           => '/^(09|\+959)[2456789]\d{6,8}$/',
             'operators'       => [
-                'MPT'   => '/^(09|\+959)(2[0-9]|4[245]|5[0-9]|8[0-9]|91|73)\d{5,9}$/',
-                'ATOM'  => '/^(09|\+959)(7[4-9]|6[5-9])\d{5,9}$/',
-                'U9'    => '/^(09|\+959)(9[4-9]|40)\d{5,9}$/',
-                'Mytel' => '/^(09|\+959)(6[1-3]|96[0-9])\d{5,9}$/',
+                'MPT'   => [
+                    'name'  => 'MPT',
+                    'regex' => '/^(09|\+959)(2[0-9]|4[245]|5[0-9]|8[0-9]|91|73)\d{5,9}$/',
+                    'logo'  => 'https://upload.wikimedia.org/wikipedia/en/3/3c/Myanma_Posts_and_Telecommunications_logo.png',
+                ],
+                'ATOM'  => [
+                    'name'  => 'ATOM',
+                    'regex' => '/^(09|\+959)(7[4-9]|6[5-9])\d{5,9}$/',
+                    'logo'  => 'https://www.atom.com.mm/themes/custom/atom/logo.svg',
+                ],
+                'U9'    => [
+                    'name'  => 'U9',
+                    'regex' => '/^(09|\+959)(9[4-9]|40)\d{5,9}$/',
+                    'logo'  => 'https://upload.wikimedia.org/wikipedia/commons/4/4b/Ooredoo_logo.svg',
+                ],
+                'Mytel' => [
+                    'name'  => 'Mytel',
+                    'regex' => '/^(09|\+959)(6[1-3]|96[0-9])\d{5,9}$/',
+                    'logo'  => 'https://www.mytel.com.mm/images/logo.png',
+                ],
             ],
         ],
 
         'TH' => [
+            'name'            => 'Thailand',
+            'flag'            => '🇹🇭',
             'country_code'    => '66',
             'national_prefix' => '0',
+            'min_length'      => 9,
+            'max_length'      => 11,
             'regex'           => '/^(0|\+66)\d{8,9}$/',
-        ],
-
-        'JP' => [
-            'country_code'    => '81',
-            'national_prefix' => '0',
-            'regex'           => '/^(0|\+81)\d{9,10}$/',
-        ],
-
-        'US' => [
-            'country_code'    => '1',
-            'national_prefix' => null,
-            'regex'           => '/^(\+1)?\d{10}$/',
         ],
 
     ],
