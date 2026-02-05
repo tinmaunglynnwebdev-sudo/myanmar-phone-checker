@@ -21,7 +21,7 @@ return [
     */
     'countries' => [
 
-        'CN' => [
+        'CN' => [ // like +86-139-1234-5678
             'name'            => 'China',
             'flag'            => '🇨🇳',
             'country_code'    => '86',
@@ -31,7 +31,7 @@ return [
             'regex'           => '/^(0|\+86)?1\d{10}$/',
         ],
 
-        'US' => [
+        'US' => [ // like +1-123-456-7890
             'name'            => 'USA',
             'flag'            => '🇺🇸',
             'country_code'    => '1',
@@ -41,7 +41,7 @@ return [
             'regex'           => '/^(\+1)?\d{10}$/',
         ],
 
-        'JP' => [
+        'JP' => [ // like +81-90-1234-5678
             'name'            => 'Japan',
             'flag'            => '🇯🇵',
             'country_code'    => '81',
@@ -51,7 +51,7 @@ return [
             'regex'           => '/^(0|\+81)?[789]0\d{8}$/', // Mobile focus
         ],
 
-        'VN' => [
+        'VN' => [ // like +84 912 345 678
             'name'            => 'Vietnam',
             'flag'            => '🇻🇳',
             'country_code'    => '84',
@@ -61,7 +61,7 @@ return [
             'regex'           => '/^(0|\+84)?[35789]\d{8}$/',
         ],
 
-        'GB' => [
+        'GB' => [ // like +44 7700 900000
             'name'            => 'United Kingdom',
             'flag'            => '🇬🇧',
             'country_code'    => '44',
@@ -71,7 +71,7 @@ return [
             'regex'           => '/^(0|\+44)?7\d{9}$/',
         ],
 
-        'MM' => [
+        'MM' => [ // like +95 912 345 678
             'name'            => 'Myanmar',
             'flag'            => '🇲🇲',
             'country_code'    => '95',
