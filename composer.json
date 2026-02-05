@@ -1,5 +1,5 @@
 {
-    "name": "reusable/phone-checker",
+    "name": "laravel/phone-checker",
     "description": "A reusable phone number validation package for Laravel.",
     "type": "library",
     "license": "MIT",
