@@ -103,7 +103,7 @@ return [
             ],
         ],
 
-        'TH' => [
+        'TH' => [ // like +66 912 345 678
             'name'            => 'Thailand',
             'flag'            => '🇹🇭',
             'country_code'    => '66',
