@@ -1,10 +1,10 @@
 <?php
 
-namespace Reusable\PhoneChecker\Rules;
+namespace Moetain\PhoneChecker\Rules;
 
 use Closure;
 use Illuminate\Contracts\Validation\ValidationRule;
-use Reusable\PhoneChecker\Facades\PhoneChecker;
+use Moetain\PhoneChecker\Facades\PhoneChecker;
 
 class Phone implements ValidationRule
 {

@@ -1,6 +1,6 @@
 <?php
 
-namespace Reusable\PhoneChecker;
+namespace Moetain\PhoneChecker;
 
 use Illuminate\Support\Facades\Config;
 

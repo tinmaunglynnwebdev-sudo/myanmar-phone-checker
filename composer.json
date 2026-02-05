@@ -1,25 +1,25 @@
 {
-    "name": "laravel/phone-checker",
+    "name": "moetain/myanmar-phone-checker",
     "description": "A reusable phone number validation package for Laravel.",
     "type": "library",
     "license": "MIT",
     "authors": [
         {
-            "name": "Cascade",
-            "email": "cascade@example.com"
+            "name": "Moetain",
+            "email": "moetain@gmail.com"
         }
     ],
     "minimum-stability": "dev",
     "require": {},
     "autoload": {
         "psr-4": {
-            "Reusable\\PhoneChecker\\": "src/"
+            "Moetain\\PhoneChecker\\": "src/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "Reusable\\PhoneChecker\\PhoneCheckerServiceProvider"
+                "Moetain\\PhoneChecker\\PhoneCheckerServiceProvider"
             ]
         }
     }

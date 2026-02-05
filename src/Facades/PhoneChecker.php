@@ -1,6 +1,6 @@
 <?php
 
-namespace Reusable\PhoneChecker\Facades;
+namespace Moetain\PhoneChecker\Facades;
 
 use Illuminate\Support\Facades\Facade;
 
@@ -9,7 +9,7 @@ use Illuminate\Support\Facades\Facade;
  * @method static string getOperator(string $phone, string|null $country = null)
  * @method static string getCountry(string $phone)
  *
- * @see \Reusable\PhoneChecker\PhoneChecker
+ * @see \Moetain\PhoneChecker\PhoneChecker
  */
 class PhoneChecker extends Facade
 {
