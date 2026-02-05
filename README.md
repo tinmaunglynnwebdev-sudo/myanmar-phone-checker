@@ -1,8 +1,8 @@
 # Phone Checker for Laravel
 
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/reusable/phone-checker.svg?style=flat-square)](https://packagist.org/packages/reusable/phone-checker)
-[![Total Downloads](https://img.shields.io/packagist/dt/reusable/phone-checker.svg?style=flat-square)](https://packagist.org/packages/reusable/phone-checker)
-[![License](https://img.shields.io/packagist/l/reusable/phone-checker.svg?style=flat-square)](https://packagist.org/packages/reusable/phone-checker)
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/moetain/myanmar-phone-checker.svg?style=flat-square)](https://packagist.org/packages/moetain/myanmar-phone-checker)
+[![Total Downloads](https://img.shields.io/packagist/dt/moetain/myanmar-phone-checker.svg?style=flat-square)](https://packagist.org/packages/moetain/myanmar-phone-checker)
+[![License](https://img.shields.io/packagist/l/moetain/myanmar-phone-checker.svg?style=flat-square)](https://packagist.org/packages/moetain/myanmar-phone-checker)
 [![Tests](https://img.shields.io/github/actions/workflow/status/tinmaunglynnwebdev-sudo/phone-checker-laravel/run-tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/tinmaunglynnwebdev-sudo/phone-checker-laravel/actions)
 
 A sophisticated, highly configurable phone number validation and identification package for Laravel. Designed for precision, it handles sanitization, validation, and advanced metadata extraction like operator and country detection.
@@ -21,7 +21,7 @@ A sophisticated, highly configurable phone number validation and identification 
 Install the package via composer:
 
 ```bash
-composer require reusable/phone-checker
+composer require moetain/myanmar-phone-checker
 ```
 
 The service provider will automatically register itself.
@@ -47,7 +47,7 @@ The package provides a convenient `PhoneChecker` facade and is also available vi
 
 #### Via Facade
 ```php
-use Reusable\PhoneChecker\Facades\PhoneChecker;
+use Moetain\PhoneChecker\Facades\PhoneChecker;
 
 // Check if a number is valid for Myanmar
 PhoneChecker::check('09421234567', 'MM'); // true
@@ -55,7 +55,7 @@ PhoneChecker::check('09421234567', 'MM'); // true
 
 #### Via Dependency Injection
 ```php
-use Reusable\PhoneChecker\PhoneChecker;
+use Moetain\PhoneChecker\PhoneChecker;
 
 public function store(Request $request, PhoneChecker $checker)
 {
@@ -70,7 +70,7 @@ public function store(Request $request, PhoneChecker $checker)
 The package includes a custom validation rule for seamless integration with Laravel's validation system.
 
 ```php
-use Reusable\PhoneChecker\Rules\Phone;
+use Moetain\PhoneChecker\Rules\Phone;
 
 $request->validate([
     'phone' => ['required', new Phone('MM')],

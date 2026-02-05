@@ -1,8 +1,8 @@
 # Phone Checker for Laravel (မြန်မာဘာသာ)
 
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/reusable/phone-checker.svg?style=flat-square)](https://packagist.org/packages/reusable/phone-checker)
-[![Total Downloads](https://img.shields.io/packagist/dt/reusable/phone-checker.svg?style=flat-square)](https://packagist.org/packages/reusable/phone-checker)
-[![License](https://img.shields.io/packagist/l/reusable/phone-checker.svg?style=flat-square)](https://packagist.org/packages/reusable/phone-checker)
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/moetain/myanmar-phone-checker.svg?style=flat-square)](https://packagist.org/packages/moetain/myanmar-phone-checker)
+[![Total Downloads](https://img.shields.io/packagist/dt/moetain/myanmar-phone-checker.svg?style=flat-square)](https://packagist.org/packages/moetain/myanmar-phone-checker)
+[![License](https://img.shields.io/packagist/l/moetain/myanmar-phone-checker.svg?style=flat-square)](https://packagist.org/packages/moetain/myanmar-phone-checker)
 
 Laravel အတွက် ဖုန်းနံပါတ် စစ်ဆေးခြင်း (Validation) နှင့် Metadata များ (Operator, Country) ခွဲခြားခြင်းများကို လွယ်ကူစွာ ပြုလုပ်နိုင်သည့် Package ဖြစ်ပါသည်။ ၎င်းကို စနစ်တကျ တည်ဆောက်ထားပြီး လိုအပ်သလို စိတ်ကြိုက် ပြင်ဆင် အသုံးပြုနိုင်ပါသည်။
 
@@ -20,7 +20,7 @@ Laravel အတွက် ဖုန်းနံပါတ် စစ်ဆေးခ�
 Package ကို composer အသုံးပြု၍ တပ်ဆင်နိုင်ပါသည်:
 
 ```bash
-composer require reusable/phone-checker
+composer require moetain/myanmar-phone-checker
 ```
 
 Service provider ကို အလိုအလျောက် register ပြုလုပ်ပေးသွားမည် ဖြစ်ပါသည်။
@@ -46,7 +46,7 @@ Config file တွင် အောက်ပါတို့ကို ပြင်
 
 #### Facade အသုံးပြုပုံ
 ```php
-use Reusable\PhoneChecker\Facades\PhoneChecker;
+use Moetain\PhoneChecker\Facades\PhoneChecker;
 
 // မြန်မာဖုန်းနံပါတ် ဟုတ်မဟုတ် စစ်ဆေးခြင်း
 PhoneChecker::check('09421234567', 'MM'); // true
@@ -54,7 +54,7 @@ PhoneChecker::check('09421234567', 'MM'); // true
 
 #### Dependency Injection အသုံးပြုပုံ
 ```php
-use Reusable\PhoneChecker\PhoneChecker;
+use Moetain\PhoneChecker\PhoneChecker;
 
 public function store(Request $request, PhoneChecker $checker)
 {
@@ -69,7 +69,7 @@ public function store(Request $request, PhoneChecker $checker)
 Laravel ၏ validation system တွင် custom rule အဖြစ် တိုက်ရိုက် အသုံးပြုနိုင်ပါသည်။
 
 ```php
-use Reusable\PhoneChecker\Rules\Phone;
+use Moetain\PhoneChecker\Rules\Phone;
 
 $request->validate([
     'phone' => ['required', new Phone('MM')],
